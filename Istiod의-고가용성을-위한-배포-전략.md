@@ -1,0 +1,1 @@
+[Istiod의 고가용성을 위한 배포 전략](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/4)
