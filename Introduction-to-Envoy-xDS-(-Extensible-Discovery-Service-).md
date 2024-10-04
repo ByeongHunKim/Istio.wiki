@@ -4,7 +4,7 @@
 
 - Envoy는 xDS를 통해 서비스 메쉬 내에서 변경 사항이 발생할 때마다 자동으로 새로운 설정을 수신하고 적용
 - xDS는 Istio와 Envoy 간의 동적 구성 시스템에서 사용되는 API들의 모음
-- xDS의 x에는 대표적으로 Listener(LDS), Route(RDS), Cluster(CDS), Endpoint(EDS)가 있
+- xDS의 x에는 대표적으로 Listener(LDS), Route(RDS), Cluster(CDS), Endpoint(EDS)가 있다
 
 ## [What discovery services are included in xDS?](https://jimmysong.io/en/blog/istio-delta-xds-for-envoy/#:~:text=What%20discovery%20services%20are%20included%20in%20xDS%3F)
 
