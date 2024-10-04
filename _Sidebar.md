@@ -6,7 +6,7 @@
 
 ---
 
-# Issues
+# Istio Deep Dive History
 
 ## Istio Mechanism
 
