@@ -33,6 +33,13 @@
 
 ---
 
+## 코드 레벨 분석
+
+- [EDS부분](https://github.com/ByeongHunKim/Istio/blob/1.23.2/pilot/pkg/xds/eds.go)
+
+
+---
+
 ## 리마인드
 
 - xDS API는 Envoy가 네트워크 설정에 필요한 각종 리소스 정보를 개별적으로 처리하는 서비스
