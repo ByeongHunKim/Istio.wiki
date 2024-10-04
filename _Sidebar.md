@@ -28,3 +28,4 @@
 # Istio Core knowledge
 
 * [Introduction to Envoy xDS ( Extensible Discovery Service )](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
+* [Dynamic Admission Controller](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/12#issuecomment-2393174692)
