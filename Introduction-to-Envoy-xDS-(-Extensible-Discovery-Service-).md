@@ -1,4 +1,4 @@
-# [Reference](https://jimmysong.io/en/blog/istio-delta-xds-for-envoy/#:~:text=How%20Does%20Istio%20Send%20Configurations%20to%20Envoy%20Sidecars%3F)
+# [Reference 1 : Jimmysong](https://jimmysong.io/en/blog/istio-delta-xds-for-envoy/#:~:text=How%20Does%20Istio%20Send%20Configurations%20to%20Envoy%20Sidecars%3F)
 
 ## [What is xDS?](https://jimmysong.io/en/blog/istio-delta-xds-for-envoy/#:~:text=How%20Does%20Istio%20Send%20Configurations%20to%20Envoy%20Sidecars%3F)
 
@@ -47,4 +47,8 @@
 - ADS는 이러한 xDS API들을 하나의 요청으로 통합해, 복잡한 네트워크 환경에서도 각 리소스 정보를 쉽게 관리하고 전달할 수 있도록 만든 통합형 서비스
 - xDS는 개별 API들의 묶음으로, ADS는 그 묶음을 효율적으로 관리하고 전송하기 위한 집약적 통신 방식이라고 볼 수 있음
 - RDS와 LDS는 상대적으로 고정된 설정이 많아, 클러스터와 엔드포인트처럼 자주 업데이트되지는 않음
+
+---
+# [Reference 2 - Istio Internals: xDS](https://www.anyflow.net/sw-engineer/istio-internals-by-xds)
+
 
