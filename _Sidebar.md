@@ -21,6 +21,7 @@
 
 ## Iptables
 * [iptables traffic hijacking에서 iptables 몇 계층까지 처리 되는지?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/13)
+* [Iptables에서 NAT(SNAT) 테이블이 INPUT 체인을 정확히 어느 상황에서 쓰는지?](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/17)
 
 ---
 
