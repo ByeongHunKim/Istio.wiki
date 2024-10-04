@@ -1,1 +1,10 @@
+# 목표
+
 istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mTLS)까지는 아니지만, traffic management 정도는 경험을 해보았기 때문에 여기서 좀 더 깊게 들어가서 istio의 동작 원리등 필요한 기반 지식들을 습득하는 것을 목표로 하고 있음.
+
+## 유용한 사이트
+
+- [sidecar injection in Istio](https://www.solo.io/blog/istios-networking-in-depth/)
+- [admission controller](https://coffeewhale.com/kubernetes/admission-control/2021/04/28/opa1/)
+- [dynamic admission control](https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/)
+- [istio-internals-by-xds](https://www.anyflow.net/sw-engineer/istio-internals-by-xds)
