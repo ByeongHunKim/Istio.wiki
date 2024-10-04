@@ -8,7 +8,7 @@
 
 # Istio Deep Dive History
 
-## Istio Mechanism
+## Istio Detail
 
 * [Envoy Proxy가 Application Pod에 injection 되는 상세 과정은?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/12)
 * [Istio custom resource들이 어떻게 mesh logic으로 변하는가?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/3)
