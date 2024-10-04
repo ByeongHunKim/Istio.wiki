@@ -2,6 +2,7 @@
 * [week1 information](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/2)
 * [week2 information](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/7)
 * [week3 information](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/8)
+* [week4 information](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/18)
 
 ---
 
@@ -18,3 +19,10 @@
 
 ## Istio HA
 * [Istiod의 고가용성을 위한 배포 전략](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/4)
+
+
+---
+
+# Istio Core knowledge
+
+* [Introduction to Envoy xDS ( Extensible Discovery Service )](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
