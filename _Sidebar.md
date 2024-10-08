@@ -3,6 +3,7 @@
 * [week2 information](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/7)
 * [week3 information](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/8)
 * [week4 information](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/18)
+* [week5 information](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/20)
 
 ---
 
