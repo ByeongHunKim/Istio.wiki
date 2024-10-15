@@ -16,3 +16,6 @@ istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mT
 3. 어떻게 mesh logic이 envoy에 전파되는가?
 4. xDS API ( Envoy )
 5. [gRPC](https://cla9.tistory.com/177?category=993774)
+
+## 추후 등록할 issue 
+- envoy가 L3,4 에서 동작하는거라면 좀 이해가 안되는게 이미 alb ( L7 ) 에서 요청이 클러스터 내부로 들어온 상태에서 어떻게 다시 L3,4를 참조할 수 있게 되는 지 이해가 안된다
