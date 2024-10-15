@@ -15,3 +15,4 @@ istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mT
 2. Envoy Proxy가 어떻게 트래픽을 가로채는가?
 3. 어떻게 mesh logic이 envoy에 전파되는가?
 4. xDS API ( Envoy )
+5. [gRPC](https://cla9.tistory.com/177?category=993774)
