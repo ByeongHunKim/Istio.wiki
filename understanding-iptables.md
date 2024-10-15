@@ -78,3 +78,7 @@ destination: 트래픽의 목적지 IP 주소 또는 서브넷 또는 아무 곳
 
 출력에서 Init 컨테이너는 iptables의 기본 링크에 규칙을 만들지 않고 대신 새 링크를 생성한다는 것을 알 수 있습니다.
 
+---
+[유튜브링크](https://youtu.be/5PnRdSO3CVo?si=XLrgZVEQWdEFiEVu)
+
+
