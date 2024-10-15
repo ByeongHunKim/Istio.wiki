@@ -8,3 +8,10 @@ istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mT
 - [admission controller](https://coffeewhale.com/kubernetes/admission-control/2021/04/28/opa1/)
 - [dynamic admission control](https://kubernetes.io/docs/reference/access-authn-authz/extensible-admission-controllers/)
 - [istio-internals-by-xds](https://www.anyflow.net/sw-engineer/istio-internals-by-xds)
+
+## 생각한 istio 로드맵
+
+1. iptables
+2. Envoy Proxy가 어떻게 트래픽을 가로채는가?
+3. 어떻게 mesh logic이 envoy에 전파되는가?
+4. xDS API ( Envoy )
