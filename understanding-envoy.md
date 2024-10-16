@@ -16,3 +16,6 @@
 * HTTP Connection Manager 내부에 있는 Sub Filters를 순회합니다.
 * L7 필터 마지막에 위치한 Router Filter는 사용자의 Routing Path 요청과 적합한 Cluster를 찾고 해당 Cluster에게 트래픽을 Forwarding 하는 역할을 수행합니다. 
 * Cluster는 내부에 설정된 로드밸런싱 정책등을 고려하여 적합한 Endpoint를 선정하며, 해당 Endpoint에 매칭되는 Service로 트래픽이 전달됩니다.
+
+
+이를 바탕으로 cluster에서 실습을 진행하여 특정 namespace에 설정되어있는 xDS API들 ( LDS, RDS, CDS, EDS ) 의 구성을 확인하였고 [이슈](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/3#issuecomment-2415786015)에 기록해두었음.
