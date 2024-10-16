@@ -34,3 +34,6 @@
 * [Envoy](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/understanding-envoy)
 * [Envoy xDS API](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
 * [Dynamic Admission Controller](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/12#issuecomment-2393174692)
+
+# Istio Trouble Shooting
+* [Dark Release를 특정 프로젝트의 production 환경에 적용하는 과정에서의 문제](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/24)
