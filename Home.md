@@ -19,9 +19,9 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
 ## 생각한 istio 로드맵
 
 1. 어떻게 sidecar pattern으로 파드에 envoy proxy container가 주입되는가?
-   - admission controller
-   - custom webhook
-   - init container
+   - mutating admission controller
+   - mutatingwebhookconfigurations
+   - istio-sidecar-injector webhook
 2. yaml 형식으로 정의된 istio custom resources들이 어떻게 mesh logic이 envoy에 전파되는가?
    - istio custom resources ( gateway, virtualService, destinationRule, authorizationPolicy, envoyFilter 등 )
    - istiod ( istio architecture )
@@ -31,6 +31,7 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
    - iptables
    - netFilter
    - kernel/user 영역
+   - init container
 4. 3에서 가로챈 이후 envoy 에서 내부적으로 어떻게 동작해서 최종 목적지인 어플리케이션으로 트래픽을 전달하는가?
    - envoy 구조
    - envoy 동작원리
