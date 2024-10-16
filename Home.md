@@ -18,12 +18,21 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
 
 ## 생각한 istio 로드맵
 
-1. iptables
-2. Envoy Proxy가 어떻게 트래픽을 가로채는가?
-3. 어떻게 mesh logic이 envoy에 전파되는가?
-4. xDS API ( Envoy )
-5. [gRPC](https://cla9.tistory.com/177?category=993774)
+1. 어떻게 sidecar pattern으로 파드에 envoy proxy container가 주입되는가?
+   - admission controller
+   - custom webhook
+   - init container
+2. yaml 형식으로 정의된 istio custom resources들이 어떻게 mesh logic이 envoy에 전파되는가?
+   - xDS API ( Envoy )
+   - [gRPC](https://cla9.tistory.com/177?category=993774)
+3. 1에서 주입된 Envoy Proxy가 어떻게 트래픽을 가로채는가?
+   - iptables
+4. 3에서 가로챈 이후 envoy 에서 내부적으로 어떻게 동작해서 최종 목적지인 어플리케이션으로 트래픽을 전달하는가?
+   - envoy 구조
+   - envoy 동작원리
+   - 네트워크 지식 ( OSI 7 Layer, TCP/IP stack ) 
 
+ 
 ## 추후 등록할 issue 
 - 초기 TCP 연결의 종료 - 사용자의 요청은 처음에 외부 네트워크에서 ALB(Application Load Balancer)까지 TCP 연결을 통해 도달할텐데 ALB는 요청을 처리한 후, 클러스터 내부의 Istio Ingress Gateway로 새로운 TCP 연결을 생성하는게 맞는가?
    - envoy가 L3,4 에서 동작하는거라면 좀 이해가 안되는게 이미 alb ( L7 ) 에서 요청이 클러스터 내부로 들어온 상태에서 어떻게 다시 L3,4를 참조할 수 있게 되는 지 이해가 안된다
