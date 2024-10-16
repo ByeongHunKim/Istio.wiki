@@ -18,4 +18,5 @@ istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mT
 5. [gRPC](https://cla9.tistory.com/177?category=993774)
 
 ## 추후 등록할 issue 
-- envoy가 L3,4 에서 동작하는거라면 좀 이해가 안되는게 이미 alb ( L7 ) 에서 요청이 클러스터 내부로 들어온 상태에서 어떻게 다시 L3,4를 참조할 수 있게 되는 지 이해가 안된다
+- 초기 TCP 연결의 종료 - 사용자의 요청은 처음에 외부 네트워크에서 ALB(Application Load Balancer)까지 TCP 연결을 통해 도달할텐데 ALB는 요청을 처리한 후, 클러스터 내부의 Istio Ingress Gateway로 새로운 TCP 연결을 생성하는게 맞는가?
+   - envoy가 L3,4 에서 동작하는거라면 좀 이해가 안되는게 이미 alb ( L7 ) 에서 요청이 클러스터 내부로 들어온 상태에서 어떻게 다시 L3,4를 참조할 수 있게 되는 지 이해가 안된다
