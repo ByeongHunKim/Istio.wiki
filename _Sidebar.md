@@ -9,7 +9,6 @@
 ---
 
 # Istio Core knowledge
-
 * [Envoy](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/understanding-envoy)
 * [Envoy xDS API](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
 * [Dynamic Admission Controller](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/12#issuecomment-2393174692)
@@ -19,7 +18,6 @@
 # Istio Deep Dive History
 
 ## Istio Detail
-
 * [Envoy Proxy가 Application Pod에 injection 되는 상세 과정은?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/12)
 * [Istio custom resource들이 어떻게 mesh logic으로 변하는가?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/3)
 * [Istio의 Custom Resource들이 mesh logic으로 변환된 이후 적용 순서가 어떻게 보장 되는가?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/10)
