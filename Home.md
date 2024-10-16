@@ -3,7 +3,7 @@
 istio를 기본적으로 k8s cluster에서 istio CR들을 배포해서 보안(mTLS)까지는 아니지만, traffic management 정도는 경험을 해보았기 때문에 여기서 좀 더 깊게 들어가서 istio의 동작 원리등 필요한 기반 지식들을 습득하는 것을 목표로 하고 있음.
 
 # 스터디 시즌 1 목표 달성 여부
-week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 sidecar injection이 enable된 이후 pod 생성 요청이 들어왔을 때 어떤 과정을 거쳐서 pod spec이 수정되어 pod가 최종적으로 생성되는 지, 클러스터 외부에서 생성된 파드로 향하는 트래픽이 들어왔을 때 어떻게 트래픽이 sidecar로 주입된 envoy proxy container로 리다이렉트 되는 지 그리고 envoy proxy container로 리다이렉트 된 이후에 envoy 내부에서 어떤 동작을 통해 최종적으로 어플리케이션에 도달하게 되는 지에 대한 큰 그림은 이해하게 되었습니다.
+week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sidecar injection이 enable된 이후 pod 생성 요청이 들어왔을 때 어떤 과정을 거쳐서 pod spec이 수정되어 pod가 최종적으로 생성되는 지](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/12), 클러스터 외부에서 생성된 파드로 향하는 트래픽이 들어왔을 때 어떻게 트래픽이 sidecar로 주입된 envoy proxy container로 리다이렉트 되는 지 그리고 envoy proxy container로 리다이렉트 된 이후에 envoy 내부에서 어떤 동작을 통해 최종적으로 어플리케이션에 도달하게 되는 지에 대한 큰 그림은 이해하게 되었습니다.
 
 이 뿐만 아니라 동적으로 설정들이 동기화되는 xDS API들에 대해서도 학습을 하여 season1 스터디 기간 동안 많은 것을 알게된 것 같아 만족스럽습니다. 
 
