@@ -17,6 +17,8 @@
 * [Istio의 Custom Resource들이 mesh logic으로 변환된 이후 적용 순서가 어떻게 보장 되는가?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/10)
 * [Envoy Proxy가 어떻게 트래픽을 가로채는가?](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/9)
 * [Istio init container 와 pause container의 연관성](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/16)
+* [Istio에서 Weighted Routing, LB, Curcuit breaking 같은 트레픽 제어를 위하여 무엇을 하는가?](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/21)
+* [istio-ingressgateway 라우팅 방법](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/22)
 
 ## Istio HA
 * [Istiod의 고가용성을 위한 배포 전략](https://github.com/ByeongHunKim/cloudclub-istio-skyline/issues/4)
