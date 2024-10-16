@@ -29,6 +29,8 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
    - [gRPC](https://cla9.tistory.com/177?category=993774)
 3. 1에서 주입된 Envoy Proxy가 어떻게 트래픽을 가로채는가?
    - iptables
+   - netFilter
+   - kernel/user 영역
 4. 3에서 가로챈 이후 envoy 에서 내부적으로 어떻게 동작해서 최종 목적지인 어플리케이션으로 트래픽을 전달하는가?
    - envoy 구조
    - envoy 동작원리
