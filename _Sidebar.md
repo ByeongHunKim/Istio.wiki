@@ -8,6 +8,14 @@
 
 ---
 
+# Istio Core knowledge
+
+* [Envoy](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/understanding-envoy)
+* [Envoy xDS API](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
+* [Dynamic Admission Controller](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/12#issuecomment-2393174692)
+
+---
+
 # Istio Deep Dive History
 
 ## Istio Detail
@@ -28,12 +36,6 @@
 * [Iptables에서 NAT(SNAT) 테이블이 INPUT 체인을 정확히 어느 상황에서 쓰는지?](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/17)
 
 ---
-
-# Istio Core knowledge
-
-* [Envoy](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/understanding-envoy)
-* [Envoy xDS API](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/wiki/Introduction-to-Envoy-xDS-(-Extensible-Discovery-Service-))
-* [Dynamic Admission Controller](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/12#issuecomment-2393174692)
 
 # Istio Trouble Shooting
 * [Dark Release를 특정 프로젝트의 production 환경에 적용하는 과정에서의 문제](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/24)
