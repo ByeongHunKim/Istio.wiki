@@ -23,7 +23,7 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
    - custom webhook
    - init container
 2. yaml 형식으로 정의된 istio custom resources들이 어떻게 mesh logic이 envoy에 전파되는가?
-   - istio custom resources
+   - istio custom resources ( gateway, virtualService, destinationRule, authorizationPolicy, envoyFilter 등 )
    - istiod ( istio architecture )
    - xDS API ( Envoy )
    - [gRPC](https://cla9.tistory.com/177?category=993774)
