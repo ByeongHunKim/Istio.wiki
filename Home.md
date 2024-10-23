@@ -9,6 +9,8 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
 
 이 뿐만 아니라 동적으로 설정들이 동기화되는 xDS API들에 대해서도 학습을 하여 season1 스터디 기간 동안 음식을 먹을 때 소화하는 시간이 필요하듯 정보를 소화하는데 시간을 보낸 것 같아 만족스럽습니다. 
 
+하지만 아직 envoy 내부 동작 구조 ( istio-proxy container 로 트래픽이 들어왔을 때 어떻게 처리되는가 ? ) 그리고 어떻게 동적으로 configuration들을 동기화하는 지에 대한 완벽한 이해를 하지 못하여 남은 숙제들도 존재합니다.
+
 ## 은소
 스터디 기간 동안 istio가 무엇이며 왜 사용하는지 알 수 있었고, 학습하면서 발생하는 궁금증을 repositoy에 issue 형식으로 작성하여 함께 궁금증을 해결할 수 있었습니다. 특히 [istio-ingressgateway 라우팅 방법](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/22)과  [Istio custom resource들이 어떻게 mesh logic으로 변하는가?](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/3) 두 issue와 그동안 공부했던 지식들을 바탕으로 istio가 동작하는 전반적인 과정을 이해하게 되면서 스터디 기간 동안 보람 있는 학습을 한 것 같아 기쁩니다. 언급한 issue 외에도 다양한 주제를 통해 istio에 대한 폭넓은 이해를 할 수 있었습니다. 항상 스터디 이끌어주신 병훈님, 자세한 정보로 궁금증을 해결해주신 성호님 감사합니다!
 
