@@ -47,10 +47,6 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
    - envoy 동작원리
    - 네트워크 지식 ( OSI 7 Layer, TCP/IP stack ) 
 
- 
-## 추후 등록할 issue 
-- 초기 TCP 연결의 종료 - 사용자의 요청은 처음에 외부 네트워크에서 ALB(Application Load Balancer)까지 TCP 연결을 통해 도달할텐데 ALB는 요청을 처리한 후, 클러스터 내부의 Istio Ingress Gateway로 새로운 TCP 연결을 생성하는게 맞는가?
-   - envoy가 L3,4 에서 동작하는거라면 좀 이해가 안되는게 이미 alb ( L7 ) 에서 요청이 클러스터 내부로 들어온 상태에서 어떻게 다시 L3,4를 참조할 수 있게 되는 지 이해가 안된다
 
 # 스터디 시즌 2 목표
 - 초반에는 시즌1 처럼 Gitlab CI/CD, EKS, AWS 등 필요한 지식 학습 -> 개인별 gitlab CI/CD 환경 세팅은 완료하기 
