@@ -12,6 +12,9 @@ week1~7까지 진행하면서 istio를 사용하는 것 뿐만 아니라 [sideca
 ## 은소
 스터디 기간 동안 istio가 무엇이며 왜 사용하는지 알 수 있었고, 학습하면서 발생하는 궁금증을 repositoy에 issue 형식으로 작성하여 함께 궁금증을 해결할 수 있었습니다. 특히 [istio-ingressgateway 라우팅 방법](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/22)과  [Istio custom resource들이 어떻게 mesh logic으로 변하는가?](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/3) 두 issue와 그동안 공부했던 지식들을 바탕으로 istio가 동작하는 전반적인 과정을 이해하게 되면서 스터디 기간 동안 보람 있는 학습을 한 것 같아 기쁩니다. 언급한 issue 외에도 다양한 주제를 통해 istio에 대한 폭넓은 이해를 할 수 있었습니다. 항상 스터디 이끌어주신 병훈님, 자세한 정보로 궁금증을 해결해주신 성호님 감사합니다!
 
+## 성호
+Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하였고 더 나아가 Istio의 동작원리에 대한 최소한의 지식을 갖추게 된 것 같아 만족합니다. 특히 그동안 리눅스 네트워크 관련 커널 지식 및 시스템 프로그래밍을 복습하는 부분에도 도움이 되었습니다. Istio가 어떻게 작동하고 Envoy가 어떻게 설정되는지 대략적으로 확인할 수 있었습니다. [istio의 고가용성을 위한 배포 전략](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/4)과 같은 상황에 따라 다른 부분에 대하여 Insight를 얻을 수 있었고 [iptables 관련해서 자세히 공부할 수 있었습니다.](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/tree/main/members/opp-13/week4) 스터디에서 좋은 자료 공유해 주신 병훈님, Ingress gateway 관련 정보 공유해주신 은소님 감사합니다!
+
 ## 유용한 사이트
 
 - [sidecar injection in Istio](https://www.solo.io/blog/istios-networking-in-depth/)
