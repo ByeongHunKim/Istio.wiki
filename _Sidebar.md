@@ -37,3 +37,5 @@
 
 # Istio Trouble Shooting
 * [Dark Release를 특정 프로젝트의 production 환경에 적용하는 과정에서의 문제](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/24)
+* [Istio CR 사용 시 k8s ingress 와의 호환성](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/27)
+* [Istio AuthorizationPolicy를 사용하여 특정 외부 IP에서만 관리자 API 엔드포인트에 접근할 수 있도록 제한](https://github.com/ByeongHunKim/Cloudclub-istio-skyline/issues/28)
