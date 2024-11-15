@@ -60,6 +60,7 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
 
 ---
 
-# istio CNCF 자격증 리뷰
+# [istio CNCF 자격증](https://training.linuxfoundation.org/certification/istio-certified-associate-ica/)
+## exam review
 https://bluehorn07.github.io/2024/04/10/istio-certificate-associate-exam-review/
 https://www.anyflow.net/sw-engineer/istio-certified-associate
