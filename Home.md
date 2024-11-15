@@ -56,3 +56,10 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
 - AWS 루트 계정은 내것을 사용하는 것으로 이미 route53등 필수적인 세팅이 되어있기 때문
    - 만약 본인 계정으로 해보고 싶은 경우도 상관없음
    - aws configure 설정을 본인 계정으로 하는 차이만 있을 뿐이기 때문
+
+
+---
+
+# istio CNCF 자격증 리뷰
+https://bluehorn07.github.io/2024/04/10/istio-certificate-associate-exam-review/
+https://www.anyflow.net/sw-engineer/istio-certified-associate
