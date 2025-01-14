@@ -38,7 +38,7 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
    - xDS API ( Envoy )
    - [gRPC](https://cla9.tistory.com/177?category=993774)
 3. 1에서 주입된 Envoy Proxy가 어떻게 트래픽을 가로채는가?
-   - iptables
+   - [iptables](https://jimmysong.io/en/blog/understanding-iptables/)
    - netFilter
    - kernel/user 영역
    - init container
