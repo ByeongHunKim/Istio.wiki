@@ -68,3 +68,6 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
 ---
 ## resources
 - https://medium.com/@wattsdave/istio-certified-associate-ica-exam-prep-51b59bdd372f#:~:text=at%20all%20times.-,Resources%20I%20Used,-Istio%20Fundamentals%3A%20Tetrate
+
+- [jimmysong님 블로그](https://jimmysong.io/en/blog/ica-certificate/)
+- [tetrate](https://academy.tetrate.io/)
