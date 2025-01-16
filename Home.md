@@ -71,3 +71,4 @@ Istio를 공부하게 되면서 Istio의 개념 및 사용 방법을 습득하�
 
 - [jimmysong님 블로그](https://jimmysong.io/en/blog/ica-certificate/)
 - [tetrate](https://academy.tetrate.io/)
+- [killercoda](https://killercoda.com/nashwan)
